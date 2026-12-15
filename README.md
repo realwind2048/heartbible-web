@@ -43,8 +43,7 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ### 사이트 맵
 1. 사이트맵 인덱스 (public/sitemap_index.xml) 파일이 root 따라서 sitemap 추가 삭제등의 변동사항은 여기에 반영해야한다.
-2. app/sitemap.tsx 파일은 기본적으로 거의 모든 페이지를 관리한다. (bible 제외)
-3. app/bible/[bible]sitemap.tsx 파일은 성경 관련 페이지를 관리한다.
+2. app/sitemap.tsx 파일이 모든 페이지를 관리한다.
 
 ## 리소스
 

@@ -5,6 +5,12 @@ const nextConfig: NextConfig = {
     removeConsole: process.env.NODE_ENV === "production", // 프로덕션에서 콘솔 제거
     // removeConsole: false, // 콘솔 로그 완전히 제거
   },
+  // 성경읽기는 개역개정 라이선스 종료로 내렸다. 남아 있는 링크와 검색 결과는 홈으로 보낸다.
+  redirects: async () => [
+    { source: '/bible', destination: '/', permanent: true },
+    { source: '/bible/:path*', destination: '/', permanent: true },
+    { source: '/share/bible/:path*', destination: '/', permanent: true },
+  ],
   rewrites: async () => [
     {
       source: '/api/sermon/:path*',
